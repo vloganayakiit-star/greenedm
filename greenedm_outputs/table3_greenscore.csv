@@ -1,0 +1,5 @@
+Model,GreenScore (Baseline),GreenScore (GreenEDM),Improvement (%)
+Decision Tree,0.9,1.0,+3.0
+Random Forest,0.9,0.9,+8.2
+XGBoost,0.8,0.9,+9.6
+SVM,0.8,0.9,+9.5
