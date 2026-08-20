@@ -812,8 +812,8 @@ with tab3:
             return ""
 
         styled = df_cls[disp_cols].style\
-            .applymap(color_pred, subset=["prediction"])\
-            .applymap(color_att,  subset=["avg_attendance"])
+            .map(color_pred, subset=["prediction"])\
+            .map(color_att,  subset=["avg_attendance"])
         st.dataframe(styled, use_container_width=True, height=350)
 
         st.markdown("---")
